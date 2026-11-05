@@ -1,5 +1,6 @@
-public class App {
+public class Menu {
     public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+        // aqui sera onde chamaremos a class principal
+        System.out.println("ola,mundo");
     }
 }
