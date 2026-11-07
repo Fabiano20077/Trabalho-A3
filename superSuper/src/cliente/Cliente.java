@@ -3,6 +3,6 @@ package cliente;
 public class Cliente {
 
     
-    String caminhoArquivo = "./superSuper/src/csv/cliente.csv";
+    String caminhoArquivo = "./src/csv/cliente.csv";
     
 }
