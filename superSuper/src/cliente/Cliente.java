@@ -7,30 +7,33 @@ public class Cliente {
 
     public int id;
     String nome;
+    String cpf;
     String dataNascimento;
     String email;
-    String endereço;
+    String telefone;
 
     public Cliente() {
 
     }
 
-    public Cliente(int id, String nome, String dataNascimento,
-                   String email, String endereço) {
+    public Cliente(int id, String nome, String cpf, String dataNascimento,
+                   String email, String telefone) {
         this.id = id;
         this.nome = nome;
+        this.cpf = cpf;
         this.dataNascimento = dataNascimento;
         this.email = email;
-        this.endereço = endereço;
+        this.telefone = telefone;
     }
 
     public void imprime() {
         System.out.println(
             "ID: " + id +
             " |Nome: " + nome +
+            " |CPF:  " + cpf +   
             " |Data de nascimento: " + dataNascimento +
             " |Email: " + email +
-            " |Endereço: " + endereço
+            " |Telefone: " + telefone
         );
     }
 
@@ -46,13 +49,16 @@ public class Cliente {
         System.out.println("Qual o nome?");
         this.nome = sc.nextLine();
 
+        System.out.println("Qual e o cpf?");
+        this.cpf = sc.nextLine();
+        
         System.out.println("Qual a data de nascimento?");
         this.dataNascimento = sc.nextLine();
 
         System.out.println("Qual o email?");
         this.email = sc.nextLine();
 
-        System.out.println("Qual o endereço?");
-        this.endereço = sc.nextLine();
+        System.out.println("Qual o telefone?");
+        this.telefone = sc.nextLine();
     }
 }
