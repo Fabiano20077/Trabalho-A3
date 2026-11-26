@@ -1,10 +1,11 @@
-
-
+package produto;
 import java.util.Scanner;
 
 import csv.Csv;
 
 public class Produto {
+
+  
 
   public String id, nome, preco, estoque, vencimento;
 
