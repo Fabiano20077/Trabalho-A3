@@ -1,4 +1,4 @@
-package produto;
+
 
 import java.util.Scanner;
 
@@ -38,5 +38,6 @@ public class Produto {
         this.estoque = sc.nextLine();
         System.out.println("Qual o vencimento?");
         this.vencimento = sc.nextLine();
+        sc.close();
     }
 }

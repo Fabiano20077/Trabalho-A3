@@ -34,19 +34,20 @@ public class ListaProdutos {
         System.out.println("Qual o código do Produto?");
         int codigo = sc.nextInt();
         removerItem(codigo);
-        salvar();        
+        salvar();       
+        sc.close(); 
     }
 
     public void removerItem(int codigo) {
         for (int i = codigo; i < qtde; i++) {
-            lista[i] = lista[i + 1];
+            lista[i] = lista[i - 1];
         }
         qtde--;
     }
 
     public void imprime() {
         for (int i = 0; i < qtde; i++) {
-            lista[i].imprime(i);
+             lista[i].imprime(i);
         }
     }
 
