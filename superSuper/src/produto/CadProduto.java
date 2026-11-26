@@ -9,7 +9,7 @@ public class CadProduto {
         listaProd.carregarDados();
     }
 
-    public void menu() {
+    public void menu(Scanner sc) {
 
       
         Screen.clear();
@@ -20,7 +20,6 @@ public class CadProduto {
         System.out.println("2) CADASTRAR");
         System.out.println("3) REMOVER");
         System.out.println("4) ALTERAR");
-        Scanner sc = new Scanner(System.in);
         int op = sc.nextInt();
         if(op == 0) {
             return;
@@ -41,6 +40,5 @@ public class CadProduto {
     public void listar() {
         listaProd.imprime();
     }
-
 
 }
