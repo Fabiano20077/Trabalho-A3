@@ -13,7 +13,7 @@ public class ListaClientes {
 
     Csv csv = new Csv();
 
-    String caminhoArquivo = "./Trabalho-A3-main/superSuper/src/csv/cliente.csv";
+    String caminhoArquivo = "./src/csv/cliente.csv";
 
     public ListaClientes() {
         lista = new Cliente[100];

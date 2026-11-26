@@ -8,7 +8,7 @@ import java.util.Scanner;
 
 public class ControleEstoque {
 
-    String caminhoArquivo = "./superSuper/src/csv/produto.csv";
+    String caminhoArquivo = "./src/csv/produto.csv";
     Produto lista[];
     int qtde;
     Csv csv = new Csv();
