@@ -2,6 +2,7 @@ import java.util.Scanner;
 
 public class CadProduto {
     ListaProdutos listaProd;
+    
 
     public CadProduto() {
         listaProd = new ListaProdutos();
@@ -9,6 +10,8 @@ public class CadProduto {
     }
 
     public void menu() {
+
+      
         Screen.clear();
         System.out.println("CADASTRO DE PRODUTOS");
         System.out.println("====================");

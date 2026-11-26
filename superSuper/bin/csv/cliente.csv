@@ -1,1 +1,4 @@
-id;nome;dataNascimento;email;endereço;
+id;nome;cpf;dataNascimento;email;telefone
+0;Joao pedro;12361231298;29/08/2008;JoaoPedro@gmail;55112312212
+1;Arthur Silva;128361276187;14/03/2008;ArthurSilva@gmail.com;31231312
+2;Jefferson Rodrigues;13123213123;10/10/2010;Jeferson.contato@gmail;231231231

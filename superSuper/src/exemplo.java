@@ -2,13 +2,13 @@ import cliente.CadCliente;
 import csv.Csv;
 import produto.Produto;
 
-public class Menu {
+public class exemplo {
 
-    String caminhoArquivo = "./superSuper/src/csv/produto.csv";
+    String caminhoArquivo = "./src/csv/produto.csv";
     Produto lista2[];
     int qte;
 
-    public Menu() {
+    public exemplo() {
         lista2 = new Produto[100];
         qte = 0;
         carregarDados();
@@ -41,7 +41,7 @@ public class Menu {
 
         // aqui sera onde chamaremos a class principal
 
-        Menu newMenu = new Menu();
+        exemplo newMenu = new exemplo();
         // Aqui sera o metodo para chamar a função e cadastro dos clientes
         CadCliente cadCliente = new CadCliente();
         cadCliente.menu();
