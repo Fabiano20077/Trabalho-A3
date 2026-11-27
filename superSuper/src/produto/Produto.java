@@ -7,13 +7,14 @@ public class Produto {
 
   
 
-  public String id, nome, preco, estoque, vencimento;
-
+  public String id, nome, vencimento;
+  public double preco; 
+  public int estoque; 
   public Produto() {
 
   }
 
-  public Produto(String id, String nome, String preco, String estoque, String vencimento) {
+  public Produto(String id, String nome, double preco, int estoque, String vencimento) {
     this.id = id;
     this.nome = nome;
     this.preco = preco;

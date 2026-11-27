@@ -14,6 +14,7 @@ public class ControleEstoque {
     Produto lista[];
     int qtde;
     Csv csv = new Csv();
+    Scanner sc = new Scanner(System.in);
 
     public ControleEstoque() {
         lista = new Produto[100];

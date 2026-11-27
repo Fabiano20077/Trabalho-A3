@@ -6,8 +6,8 @@ import java.util.Scanner;
 public class Cliente {
 
     public int id;
-    String nome;
-    String cpf;
+   public String nome;
+   public String cpf;
     String dataNascimento;
     String email;
     String telefone;
