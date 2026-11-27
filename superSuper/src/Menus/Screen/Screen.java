@@ -23,4 +23,9 @@ public class Screen {
             e.printStackTrace();
         }
     }
+
+    public static void pressEnterToContinue() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'pressEnterToContinue'");
+    }
 }

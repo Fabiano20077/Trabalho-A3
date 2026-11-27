@@ -22,6 +22,7 @@ public class ListaProdutos {
         Produto p = new Produto();
         adiciona(p);
         salvar();
+        sc.close();
     }
 
     public void adiciona(Produto p) {
