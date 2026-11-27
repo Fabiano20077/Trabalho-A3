@@ -11,19 +11,21 @@ public class Cliente {
     String dataNascimento;
     String email;
     String telefone;
+    String senha;
 
     public Cliente() {
 
     }
 
     public Cliente(int id, String nome, String cpf, String dataNascimento,
-                   String email, String telefone) {
+                   String email, String telefone, String senha) {
         this.id = id;
         this.nome = nome;
         this.cpf = cpf;
         this.dataNascimento = dataNascimento;
         this.email = email;
         this.telefone = telefone;
+        this.senha = senha;
     }
 
     public void imprime() {

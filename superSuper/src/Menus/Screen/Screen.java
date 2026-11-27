@@ -1,3 +1,4 @@
+package Menus.Screen;
 import java.io.IOException;
 
 public class Screen {

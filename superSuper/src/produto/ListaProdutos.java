@@ -1,3 +1,5 @@
+package produto;
+
 import java.util.Scanner;
 
 public class ListaProdutos {
@@ -17,7 +19,7 @@ public class ListaProdutos {
         String nome = sc.nextLine();
         System.out.println("Qual o preço do Produto?");
         double preco = sc.nextDouble();
-        Produto p = new Produto(nome, preco);
+        Produto p = new Produto();
         adiciona(p);
         salvar();
     }

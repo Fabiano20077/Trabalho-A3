@@ -1,4 +1,8 @@
+package produto;
+
 import java.util.Scanner;
+
+import Menus.Screen.Screen;
 
 public class CadProduto {
     ListaProdutos listaProd;
@@ -11,6 +15,7 @@ public class CadProduto {
 
     public void menu() {
 
+        Screen Screen = new Screen();
       
         Screen.clear();
         System.out.println("CADASTRO DE PRODUTOS");
