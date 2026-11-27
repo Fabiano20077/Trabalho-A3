@@ -1,6 +1,7 @@
 package cliente;
 
-import java.util.Scanner;
+import Menus.MenuAdm;
+import java.util.Scanner; // MUDEI: import novo
 
 public class CadCliente {
 
@@ -28,6 +29,8 @@ public class CadCliente {
             int op = Integer.parseInt(sc.nextLine());
 
             if (op == 0) {
+                MenuAdm menuAdm = new MenuAdm(); // MUDEI: cria o menu do adm
+                menuAdm.menuAdm();               // MUDEI: chama o menu do adm
                 return;
             }
 

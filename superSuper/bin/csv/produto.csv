@@ -1,3 +1,20 @@
 id;nome;preco;estoque;vencimento
-1;arroz;20;30;31/08
-01;arroz;20;44;25/07
+1;Arroz 5kg;22.90;40;31/08/2027
+2;Feijao Carioca 1kg;8.50;60;15/09/2027
+3;Feijao Preto 1kg;9.20;35;15/09/2027
+4;Macarrao Espaguete 500g;4.80;80;10/12/2027
+5;Macarrao Parafuso 500g;4.80;70;10/12/2027
+6;Farinha de Trigo 1kg;5.50;50;20/11/2027
+7;Farinha de Mandioca 500g;6.90;30;20/11/2027
+8;Acucar Refinado 1kg;4.99;90;30/06/2028
+9;Sal Refinado 1kg;2.80;100;30/06/2028
+10;Oleo de Soja 900ml;7.80;55;12/03/2027
+11;Azeite de Oliva 500ml;32.90;20;12/03/2028
+12;Cafe em Po 500g;18.50;45;05/05/2027
+13;Leite Integral 1L;5.20;120;20/02/2027
+14;Leite Desnatado 1L;5.40;80;20/02/2027
+15;Leite em Po 400g;16.90;25;10/08/2027
+16;Manteiga 200g;11.90;30;18/01/2027
+17;Margarina 500g;7.50;40;18/01/2027
+18;Queijo Mussarela 500g;24.90;20;25/12/2026
+19;Queijo Prato 500g;25.90;20;25/12/2026

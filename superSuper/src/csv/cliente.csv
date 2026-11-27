@@ -1,4 +1,5 @@
-id;nome;cpf;dataNascimento;email;telefone
-0;Joao pedro;12361231298;29/08/2008;JoaoPedro@gmail;55112312212
-1;Arthur Silva;128361276187;14/03/2008;ArthurSilva@gmail.com;31231312
-2;Jefferson Rodrigues;13123213123;10/10/2010;Jeferson.contato@gmail;231231231
+id;nome;cpf;dataNascimento;email;telefone;senha
+0;Joao pedro;12361231298;29/08/2008;JoaoPedro@gmail;55112312212;null
+1;Arthur Silva;128361276187;14/03/2008;ArthurSilva@gmail.com;31231312;null
+2;Jefferson Rodrigues;13123213123;10/10/2010;Jeferson.contato@gmail;231231231;null
+3;MARIA;08224659577;12/07/2007;MARIA.S.OLIVEIRA2007@GMAIL.COM ;1956992253;null

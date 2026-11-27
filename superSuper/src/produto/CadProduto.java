@@ -1,8 +1,7 @@
 package produto;
 
-import java.util.Scanner;
-
 import Menus.Screen.Screen;
+import java.util.Scanner;
 
 public class CadProduto {
     ListaProdutos listaProd;
@@ -39,7 +38,7 @@ public class CadProduto {
         if(op == 3) {
             listaProd.remover();
         }
-        menu();
+        menu(sc);
     }
 
     public void listar() {

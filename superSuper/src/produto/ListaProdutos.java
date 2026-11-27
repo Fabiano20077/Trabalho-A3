@@ -1,11 +1,11 @@
 package produto;
-
+import csv.Csv;
 import java.util.Scanner;
 
 public class ListaProdutos {
     public Produto lista[];
     public int qtde;
-
+    Csv csv = new Csv();
     public ListaProdutos() {
         lista = new Produto[100];
         qtde = 0;
@@ -59,11 +59,11 @@ public class ListaProdutos {
         for (int i = 0; i < qtde; i++) {
             prods[i] = lista[i];
         }
-        CsvUtil.salvar(prods, "./superMarket/produtos.csv");
+       csv.salva(prods, "./src/csv/produto.csv");
     }
 
     public void carregarDados() {
-        Produto[] prods = CsvUtil.ler("./superMarket/produtos.csv", Produto.class);
+        Produto[] prods = csv.ler("./src/csv/produto.csv", Produto.class);
         for (int i = 0; i < prods.length; i++) {
             lista[i] = prods[i];
         }

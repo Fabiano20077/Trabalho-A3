@@ -66,9 +66,8 @@ public class Comprar {
                   double subtotal = p.preco * quantidade;
                     total = total + subtotal;
                     itens = itens + p.nome + " | quantidade: " + quantidade
-                            + " | valor unitário: " + p.preco
-                            + " | subtotal: " + subtotal + "\n";
-                    System.out.println("Produto adicionado!");
+        + " | valor unitário: R$ " + String.format("%.2f", p.preco)
+        + " | subtotal: R$ " + String.format("%.2f", subtotal) + "\n";
                 }
             }
 
@@ -80,7 +79,7 @@ public class Comprar {
         System.out.println();
         System.out.println("ITENS COMPRADOS");
         System.out.println(itens);
-        System.out.println("TOTAL DA COMPRA: " + total);
+       System.out.println("TOTAL DA COMPRA: R$ " + String.format("%.2f", total));
 
        
     }

@@ -1,12 +1,12 @@
 package ControleEstoque;
 
+import Menus.MenuAdm;
+import Menus.Screen.Screen; // MUDEI: import novo
 import csv.Csv;
-import produto.Produto;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.util.Scanner;
-
-import Menus.Screen.Screen;
+import produto.Produto;
 
 public class ControleEstoque {
 
@@ -25,7 +25,7 @@ public class ControleEstoque {
     public void menu() {
 
         Screen Screen = new Screen();
-        Scanner sc = new Scanner(System.in);
+        // MUDEI: apaguei a linha "Scanner sc = new Scanner(System.in);" que ficava aqui
         int op;
 
    
@@ -40,7 +40,7 @@ public class ControleEstoque {
             System.out.println("4) REMOVER");
             System.out.println("5) REALIZAR COMPRA");
             System.out.print("Escolha: ");
-            op = sc.nextInt();
+            op = Integer.parseInt(sc.nextLine()); // MUDEI: era sc.nextInt()
 
             if (op == 1)
                 listar();
@@ -58,6 +58,9 @@ public class ControleEstoque {
                 sc.nextLine();
             }
         } while (op != 0);
+
+        MenuAdm menuAdm = new MenuAdm(); // MUDEI: volta para o menu do adm
+        menuAdm.menuAdm();               // MUDEI
     }
 
     public void cadastrar() {
@@ -150,7 +153,7 @@ public class ControleEstoque {
 
         int atual, compra;
         try {
-            atual = Integer.parseInt(lista[pos].estoque);
+           atual = lista[pos].estoque;
             System.out.print("Quantidade para comprar: ");
             compra = Integer.parseInt(sc.nextLine());
         } catch (NumberFormatException e) {
@@ -163,7 +166,7 @@ public class ControleEstoque {
         } else if (compra > atual) {
             System.out.println("Estoque insuficiente! Disponível: " + atual);
         } else {
-            lista[pos].estoque = String.valueOf(atual - compra);
+            lista[pos].estoque = atual - compra;
             salvar();
             System.out.println("Compra realizada. Novo estoque: " + lista[pos].estoque);
         }
