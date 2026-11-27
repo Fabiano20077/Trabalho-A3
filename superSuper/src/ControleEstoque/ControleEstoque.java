@@ -27,7 +27,7 @@ public class ControleEstoque {
         Scanner sc = new Scanner(System.in);
         int op;
 
-        Screen.clear();
+   
 
         do {
             System.out.println("\nCONTROLE DE ESTOQUE");
@@ -46,11 +46,11 @@ public class ControleEstoque {
             if (op == 2)
                 cadastrar();
             if (op == 3)
-                alterar(sc);
+                alterar();
             if (op == 4)
-                remover(sc);
+                remover();
             if (op == 5)
-                comprar(sc);
+                comprar();
 
             if (op != 0) {
                 System.out.println("\nPressione ENTER para continuar.");
@@ -60,6 +60,7 @@ public class ControleEstoque {
     }
 
     public void cadastrar() {
+        Screen.clear();
         if (qtde == lista.length) {
             System.out.println("Lista cheia!");
             return;
@@ -94,7 +95,7 @@ public class ControleEstoque {
         }
     }
 
-    public void alterar(Scanner sc) {
+    public void alterar() {
         listar();
         if (qtde == 0)
             return;
@@ -113,7 +114,7 @@ public class ControleEstoque {
         System.out.println("Produto alterado!");
     }
 
-    public void remover(Scanner sc) {
+    public void remover() {
         listar();
         if (qtde == 0)
             return;
@@ -134,7 +135,7 @@ public class ControleEstoque {
         System.out.println("Produto removido!");
     }
 
-    public void comprar(Scanner sc) {
+    public void comprar() {
         listar();
         if (qtde == 0)
             return;
