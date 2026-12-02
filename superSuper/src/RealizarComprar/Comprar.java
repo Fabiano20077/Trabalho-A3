@@ -65,6 +65,7 @@ public class Comprar {
                     // 4) Calcular o subtotal e somar no total
                   double subtotal = p.preco * quantidade;
                     total = total + subtotal;
+                    p.estoque = p.estoque - quantidade;
                     itens = itens + p.nome + " | quantidade: " + quantidade
         + " | valor unitário: R$ " + String.format("%.2f", p.preco)
         + " | subtotal: R$ " + String.format("%.2f", subtotal) + "\n";
@@ -79,6 +80,7 @@ public class Comprar {
         System.out.println();
         System.out.println("ITENS COMPRADOS");
         System.out.println(itens);
+        listaProdutos.salvar();
        System.out.println("TOTAL DA COMPRA: R$ " + String.format("%.2f", total));
 
        
