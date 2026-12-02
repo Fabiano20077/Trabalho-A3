@@ -46,8 +46,8 @@ public class exemplo {
         CadCliente cadCliente = new CadCliente();
         cadCliente.menu();
 
-        Produto lista = new Produto("1", "arroz", "100", "12", "25/10");
-        Produto p = new Produto("2", "arroz", "100", "12", "25/10");
+        Produto lista = new Produto("1", "arroz", 100.0, 12, "25/10");
+        Produto p = new Produto("2", "arroz", 100.0, 12, "25/10");
 
         newMenu.adiciona(lista);
         newMenu.salvar();
