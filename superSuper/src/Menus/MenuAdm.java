@@ -24,7 +24,7 @@ public class MenuAdm {
         System.out.println("O QUE VAMOS FAZER HOJE?/n");
 
         System.out.println("ACESSAR PRODUTOS - 1  ACESSAR CLIENTES - 2");
-        op = sc.nextInt();
+        op = Integer.parseInt(sc.nextLine());
 
         if (op == 1) {
             ce.menu();
