@@ -38,7 +38,6 @@ public class ControleEstoque {
             System.out.println("2) CADASTRAR");
             System.out.println("3) ALTERAR");
             System.out.println("4) REMOVER");
-            System.out.println("5) REALIZAR COMPRA");
             System.out.print("Escolha: ");
             op = Integer.parseInt(sc.nextLine()); // MUDEI: era sc.nextInt()
 
@@ -50,8 +49,6 @@ public class ControleEstoque {
                 alterar();
             if (op == 4)
                 remover();
-            if (op == 5)
-                comprar();
 
             if (op != 0) {
                 System.out.println("\nPressione ENTER para continuar.");
